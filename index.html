@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aleteo, un juego arcade</title>
+<meta name="description" content="Juego arcade en Canvas: aletea y pasa entre los tubos.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<main id="app">
+  <canvas id="game" width="720" height="1280" aria-label="Zona de juego"></canvas>
+  <button id="pause" hidden aria-label="Pausar">II</button>
+</main>
+<section id="panel" aria-live="polite"></section>
+<script src="js/config.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
